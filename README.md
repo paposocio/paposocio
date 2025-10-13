@@ -62,7 +62,7 @@ Welcome to my humble profile.
     <img src="https://avatars.githubusercontent.com/u/49996085?s=200&v=4" alt="react testing library" width="40" height="40"/>
   </a>
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Antu_mysql-workbench.svg" alt="mysql" width="40" height="40"/>
+    <img src="https://toppng.com/uploads/preview/mysql-logo-png-image-11660514413jvwkcjh4av.png" alt="mysql" width="40" height="40"/>
   </a>
 </p>
 
