@@ -1,52 +1,69 @@
-<h1 align="center">Hola 👋, soy Sebastian Peña</h1>
-<h3 align="center">(🇨🇴)</h3>
+<h1 align="center">Hi 👋, I'm Sebastián Peña</h1>
+<h3 align="center">🇨🇴 Software Developer | UI/UX Enthusiast</h3>
 
-- Bienvenido a mi humilde perfil 
-- Llevo un buen tiempo en este interesante y a la vez complejo mundo del desarrollo, empecé porque quería hacer mis propios videojuegos pero ahora estoy aqui. En esta industria considero que hay que buscar hacer las cosas de otra forma y por ello me gusta ser irreverente asi que es probable que encuentres algo "curioso" o interesante (malas practicas) pero de a poco se aprende.
+---
 
-- ⚡ Fun fact **El software puede que no sea lo mio 🥵, pero de algo se tiene que vivir 🗿.**
+### 👨‍💻 About Me
 
-<h3 align="left">Conecta:</h3>
+I am a software developer who started out in this field with the idea of creating my own video game, but whose interest shifted to UI/UX. My current goal is to become a guide or reference point for people in this sector.
+
+Welcome to my humble profile.
+
+
+---
+
+### 🚀 What I'm Working On
+- Collaborating at **Mol Labs Ltda**, developing an internal technical and metrological management platform.
+- Exploring ways to enhance user experiences using **React**, **Laravel**, and **SQL**.
+- Practicing **testing and code reliability** with **Vitest** and **React Testing Library**.
+- Improving my skills in **frontend architecture**, **UI design**, and **mentorship**.
+
+---
+
+### 🎯 Interests and Goals
+- Advancing toward a **mid/senior-level** role in frontend development.  
+- Integrating **design, logic, and usability** to create scalable and meaningful products.  
+- Teaching and contributing to open-source projects and developer communities.
+
+---
+
+### 🌐 Connect With Me
 <p align="left">
-<a href="https://linkedin.com/in/sebastian-pena-dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sebastian-pena-dev" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/sebastian-pena-dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sebastian-pena-dev" height="30" width="40" /></a>
 <a href="https://stackoverflow.com/users/23316222" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="23316222" height="30" width="40" /></a>
 </p>
 
-<h3 align="left">Lenguajes y herramientas:</h3>
-<p align="left" class='icons_container'> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdKsZOZjWNbaZ83_-cd0JDgkz_LOmGGpH9ydtxYb_kg&s"
-            alt="bootstrap" width="40" height="40" /> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"
-        rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg"
-            alt="cplusplus" width="40" height="40" /> </a> <a href="https://www.w3schools.com/css/" target="_blank"
-        rel="noreferrer"> <img
-            src="https://static-00.iconduck.com/assets.00/file-type-css-icon-1806x2048-r5fwjl3p.png"
-            alt="css3" width="40" height="40" /> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-        <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" /> </a>
-    <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img
-            src="https://cdn-icons-png.flaticon.com/512/732/732212.png"
-            alt="html5" width="40" height="40" /> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_HvhCVebxpulJMB9sKHaLbz2zF_gsmrQtYzSVIwvtyg&s" alt="java"
-            width="40" height="40" /> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-        target="_blank" rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-            alt="javascript" width="40" height="40" /> </a> <a href="https://kotlinlang.org" target="_blank"
-        rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin"
-            width="40" height="40" /> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img
-            src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-2.svg"
-            alt="mongodb" width="40" height="40" /> </a> <a href="https://www.mysql.com/" target="_blank"
-        rel="noreferrer"> <img
-            src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Antu_mysql-workbench.svg/1024px-Antu_mysql-workbench.svg.png"
-            alt="mysql" width="40" height="40" /> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_DYjiDqqH-8htO8A4J0vvEC-3MRuwaC0Kh8Ud4aoKlQ&s"
-            alt="nodejs" width="40" height="40" /> </a> <a href="https://www.photoshop.com/en" target="_blank"
-        rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php"
-            width="40" height="40" /> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-            alt="python" width="40" height="40" /> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-            alt="react" width="40" height="40" /> </a> <a href="https://www.sqlite.org/" target="_blank"
-        rel="noreferrer"> <img style="background-color: white;" src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40"
-            height="40" /> </a>
+---
+
+### 🧰 Languages & Tools
+<p align="left">
+  <a href="https://react.dev/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+  </a>
+  <a href="https://laravel.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+  </a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
+  </a>
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
+  </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
+  </a>
+  <a href="https://vitest.dev/" target="_blank" rel="noreferrer">
+    <img src="https://vitest.dev/logo.svg" alt="vitest" width="40" height="40"/>
+  </a>
+  <a href="https://testing-library.com/docs/react-testing-library/intro/" target="_blank" rel="noreferrer">
+    <img src="https://avatars.githubusercontent.com/u/49996085?s=200&v=4" alt="react testing library" width="40" height="40"/>
+  </a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Antu_mysql-workbench.svg" alt="mysql" width="40" height="40"/>
+  </a>
 </p>
+
+---
