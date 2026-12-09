@@ -1,69 +1,173 @@
-<h1 align="center">Hi 👋, I'm Sebastián Peña</h1>
-<h3 align="center">🇨🇴 Software Developer | UI/UX Enthusiast</h3>
+ <div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090D19,45:14233D,100:263B5B&height=210&section=header&text=Sebasti%C3%A1n%20Pe%C3%B1a&fontSize=48&fontColor=E6E2D9&fontAlignY=38&desc=SOFTWARE%20%20%E2%80%A2%20%20PHILOSOPHY%20%20%E2%80%A2%20%20SYSTEMS&descSize=13&descAlignY=60&descColor=D5B77A"/>
+
+*Building things, questioning assumptions.*
+
+Desarrollador de software · Estudiante de Ingeniería de Sistemas · Curious mind.
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-14233D?style=flat-square&logo=linkedin&logoColor=D5B77A)](https://linkedin.com/in/sebastian-pena-dev)
+![Location](https://img.shields.io/badge/Bogot%C3%A1-Colombia-14233D?style=flat-square&logo=googlemaps&logoColor=D5B77A)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+✦ ───────────────────────────── ✦
+
+*Somewhere between logic and curiosity.*
+
+✦ ───────────────────────────── ✦
+
+</div>
+
+## Ⅰ. The person behind the code
+
+I'm a software developer interested in more than just making things work.
+
+I enjoy understanding how systems are designed, how their components interact, and how seemingly small decisions shape their behavior.
+
+My background is in software development, but my curiosity extends into philosophy, technology, science and the social implications of the systems we build.
+
+I see programming as a way of turning abstractions into something tangible, and philosophy as a way of examining the assumptions behind those abstractions.
+
+I don't think these disciplines are as distant as they might seem.
 
 ---
 
-### 👨‍💻 About Me
+## Ⅱ. The technical laboratory
 
-I am a software developer who started out in this field with the idea of creating my own video game, but whose interest shifted to UI/UX. My current goal is to become a guide or reference point for people in this sector.
+<sub>TOOLS · LANGUAGES · EXPERIMENTS</sub>
 
-Welcome to my humble profile.
+My current technical interests revolve around software architecture, frontend engineering and the design of maintainable systems.
 
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-101B32?style=flat-square&logo=typescript&logoColor=D5B77A)
+![JavaScript](https://img.shields.io/badge/JavaScript-101B32?style=flat-square&logo=javascript&logoColor=D5B77A)
+![PHP](https://img.shields.io/badge/PHP-101B32?style=flat-square&logo=php&logoColor=D5B77A)
+![Python](https://img.shields.io/badge/Python-101B32?style=flat-square&logo=python&logoColor=D5B77A)
+![SQL](https://img.shields.io/badge/SQL-101B32?style=flat-square&logo=postgresql&logoColor=D5B77A)
+
+**Technologies**
+
+![React](https://img.shields.io/badge/React-101B32?style=flat-square&logo=react&logoColor=D5B77A)
+![Laravel](https://img.shields.io/badge/Laravel-101B32?style=flat-square&logo=laravel&logoColor=D5B77A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101B32?style=flat-square&logo=postgresql&logoColor=D5B77A)
+![MySQL](https://img.shields.io/badge/MySQL-101B32?style=flat-square&logo=mysql&logoColor=D5B77A)
+![Zustand](https://img.shields.io/badge/Zustand-101B32?style=flat-square&logo=react&logoColor=D5B77A)
+
+**Tools & concepts**
+
+![Git](https://img.shields.io/badge/Git-101B32?style=flat-square&logo=git&logoColor=D5B77A)
+![Docker](https://img.shields.io/badge/Docker-101B32?style=flat-square&logo=docker&logoColor=D5B77A)
+![REST](https://img.shields.io/badge/REST_APIs-101B32?style=flat-square&logo=fastapi&logoColor=D5B77A)
+![Architecture](https://img.shields.io/badge/Software_Architecture-101B32?style=flat-square&logo=blueprint&logoColor=D5B77A)
+
+<br/>
+
+I particularly enjoy:
+
+- Exploring architectural patterns and software design.
+- Understanding the trade-offs behind technical decisions.
+- Building modular and maintainable applications.
+- Experimenting with abstractions, automation and AI-assisted development.
+
+> I value understanding *why* something works just as much as knowing *how* to implement it.
+
+---
+
+## Ⅲ. Beyond technology
+
+<sub>PHILOSOPHY · EPISTEMOLOGY · SOCIETY</sub>
+
+Technology is never just technology.
+
+The systems we create embody assumptions, constraints, values and decisions. Understanding their technical behavior is only part of understanding their impact.
+
+Some questions I keep coming back to:
+
+<details>
+<summary><b>⌘ Philosophy & epistemology</b></summary>
+
+What does it mean to know something? What are the limits of human understanding?
+
+</details>
+
+<details>
+<summary><b>⌘ Artificial intelligence</b></summary>
+
+Can machines understand concepts, or do they operate on representations that merely resemble our own understanding?
+
+</details>
+
+<details>
+<summary><b>⌘ Technology & society</b></summary>
+
+How does technology reshape power, autonomy, privacy and human relationships?
+
+</details>
+
+<details>
+<summary><b>⌘ Systems & complexity</b></summary>
+
+How do simple rules produce complex behaviors? Can we really predict the systems we design?
+
+</details>
+
+These aren't necessarily questions with definitive answers. They're directions worth exploring.
 
 ---
 
-### 🚀 What I'm Working On
-- Collaborating at **Mol Labs Ltda**, developing an internal technical and metrological management platform.
-- Exploring ways to enhance user experiences using **React**, **Laravel**, and **SQL**.
-- Practicing **testing and code reliability** with **Vitest** and **React Testing Library**.
-- Improving my skills in **frontend architecture**, **UI design**, and **mentorship**.
+## Ⅳ. Current orbit
+
+<sub>THINGS I'M CURRENTLY EXPLORING</sub>
+
+| Field | Areas of interest |
+|:--|:--|
+| Software | Architecture, design patterns, systems thinking |
+| AI | Understanding, abstraction and alignment |
+| Philosophy | Philosophy of technology, epistemology |
+| Language | Meaning, rules and interpretation |
+| Society | Technology, power and human agency |
 
 ---
 
-### 🎯 Interests and Goals
-- Advancing toward a **mid/senior-level** role in frontend development.  
-- Integrating **design, logic, and usability** to create scalable and meaningful products.  
-- Teaching and contributing to open-source projects and developer communities.
+## Ⅴ. The repository
+
+<sub>PROJECTS · NOTES · EXPERIMENTS</sub>
+
+This GitHub is a collection of things I'm building, learning and experimenting with.
+
+- **Projects** — Applications and software experiments.
+- **Explorations** — Technical implementations, architectural ideas and prototypes.
+- **Learning** — Concepts, exercises and experiments that help me understand something better.
+
+Not everything here is a finished product. Some things are experiments, some are work in progress, and others are simply attempts to answer a question.
 
 ---
 
-### 🌐 Connect With Me
-<p align="left">
-<a href="https://www.linkedin.com/in/sebastian-pena-dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sebastian-pena-dev" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/23316222" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="23316222" height="30" width="40" /></a>
-</p>
+<div align="center">
 
----
+<br/>
 
-### 🧰 Languages & Tools
-<p align="left">
-  <a href="https://react.dev/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://laravel.com/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Laravel.svg/1969px-Laravel.svg.png" alt="laravel" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://vitest.dev/" target="_blank" rel="noreferrer">
-    <img src="https://vitest.dev/logo.svg" alt="vitest" width="40" height="40"/>
-  </a>
-  <a href="https://testing-library.com/docs/react-testing-library/intro/" target="_blank" rel="noreferrer">
-    <img src="https://avatars.githubusercontent.com/u/49996085?s=200&v=4" alt="react testing library" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://toppng.com/uploads/preview/mysql-logo-png-image-11660514413jvwkcjh4av.png" alt="mysql" width="40" height="40"/>
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101B32,100:090D19&height=2&section=footer&reversal=false" width="70%"/>
 
----
+### Between logic and curiosity.
+
+*Code gives ideas a structure.*  
+*Philosophy teaches us to question it.*
+
+<br/>
+
+✦ &nbsp; **Keep questioning. Keep building.** &nbsp; ✦
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263B5B,100:090D19&height=100&section=footer"/>
+
+</div>
